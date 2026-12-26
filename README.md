@@ -1,14 +1,7 @@
 # termux-proot-services
 
 > [!WARNING]
-> **Legacy / 已废弃**
->
-> This repository is no longer maintained.
-> Please use the new repository:
-> `https://github.com/Thankyou-Cheems/termux-debian-chroot-homelab`
->
-> 本仓库已停止维护，请迁移到新仓库：
-> `https://github.com/Thankyou-Cheems/termux-debian-chroot-homelab`
+> 这个 proot 方案已停止维护。新部署请先看 [Termux Debian Chroot Homelab](https://github.com/Thankyou-Cheems/termux-debian-chroot-homelab) 的运行条件。下文用于查阅原有安装，两个方案的目录和启动方式不同。
 
 在 Android Termux + Debian proot-distro 场景下，提供可恢复、可维护、可审计的服务运维脚本与模板。
 
